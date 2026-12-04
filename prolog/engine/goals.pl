@@ -16,5 +16,4 @@ negated(Goal, Inner) :- nonvar(Goal), Goal = not(Inner).
 negated(Goal, Inner) :- nonvar(Goal), Goal = (\+ Inner).
 
 cut_marker(Height, '$cut'(Height)).
-
 cut_goal(Goal, Height) :- nonvar(Goal), Goal = '$cut'(Height).
